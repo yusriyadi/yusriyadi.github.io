@@ -4,20 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yusriyadi | Android Developer</title>
+    <title>Yusriyadi | Lead Android Developer</title>
     <meta name="description"
-        content="Portfolio of Yusriyadi, a Lead Android Developer specializing in mobile apps and IoT solutions.">
+        content="Portfolio of Yusriyadi, a Lead Mobile Android Developer specializing in mobile apps, POS systems, and IoT solutions.">
 
-    <!-- Google Fonts: Outfit -->
+    <!-- Custom Geometric SVG Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='2' y='2' width='32' height='32' rx='7' fill='%23166A39' stroke='%23112D1D' stroke-width='3'/%3E%3Cpath d='M11 10.5L18 19.5L25 10.5M18 19.5V26.5' fill='none' stroke='%23EEF6F0' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='26.5' cy='25.5' r='3' fill='%23ECC44E' stroke='%23112D1D' stroke-width='1.5'/%3E%3C/svg%3E">
+
+    <!-- Google Fonts: Space Grotesk, Outfit, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Outfit:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
         rel="stylesheet">
 
     <!-- Icons -->
     <link rel="stylesheet" href="css/font-awesome.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Fallback/Newer icons -->
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/modern-portfolio.css">
@@ -26,392 +30,706 @@
 <body>
 
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">Yusriyadi<span class="text-gradient">.</span></a>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#tools">Free Tools</a>
-                <a href="#contact">Contact Me</a>
+    <header class="navbar-wrap">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="brand" aria-label="Yusriyadi Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 5.5L12 13L18 5.5M12 13V19" stroke="#EEF6F0" stroke-width="2.6"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="18.5" cy="18.5" r="2.5" fill="#ECC44E" stroke="#112D1D" stroke-width="1.2" />
+                    </svg>
+                </span>
+                <span>Yusriyadi<span class="brand-dot">.</span></span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="navLinks">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" />
+                </svg>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#tools" class="nav-link">Free Tools</a>
+                <a href="#contact" class="btn btn-primary btn-sm nav-cta">Contact Me</a>
             </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="glow glow-1"></div>
-        <div class="glow glow-2"></div>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="hero-eyebrow">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>LEAD ANDROID DEVELOPER &bull; YOGYAKARTA, ID</span>
+                    </div>
 
-        <div class="container hero-content">
-            <p class="hero-tagline">Hello, I'm</p>
-            <h1><span class="text-gradient">Yusriyadi</span></h1>
-            <p class="hero-description" style="font-size: 1.5rem; color: var(--text-primary); font-weight: 300;">
-                Mobile Android Developer
-            </p>
-            <p class="hero-description">
-                Building robust mobile applications and connecting devices to the digital world. Based in Yogyakarta,
-                Indonesia.
-            </p>
-            <div class="hero-buttons">
-                <a href="#experience" class="btn">View My Experience</a>
-                <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    <h1 class="hero-title">
+                        Hello, I'm <span class="hero-highlight">Yusriyadi</span>.
+                    </h1>
+
+                    <p class="hero-role">Lead Mobile Android Developer &amp; IoT Enthusiast</p>
+
+                    <p class="hero-description">
+                        Building robust mobile applications and connecting devices to the digital world.
+                        Focused on clean architecture, offline-first POS experiences, and practical developer utilities.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#experience" class="btn btn-primary">
+                            View Experience <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#tools" class="btn btn-secondary">
+                            Explore Free Tools
+                        </a>
+                        <a href="#contact" class="btn btn-gold">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Editorial Profile Dossier Card -->
+                <aside class="dossier-card" aria-label="Quick profile summary">
+                    <div class="dossier-header">
+                        <span>PROFILE // INDEX</span>
+                        <div class="dossier-dots" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span class="is-gold"></span>
+                        </div>
+                    </div>
+                    <div class="dossier-portrait">
+                        <img src="img/portfolio/profile-yusri.jpg" alt="Portrait of Yusriyadi" loading="eager">
+                        <span class="dossier-portrait-tag">Yogyakarta, ID</span>
+                    </div>
+                    <div class="dossier-body">
+                        <div class="dossier-row">
+                            <span class="dossier-label">Role</span>
+                            <span class="dossier-value">Lead Mobile Android Dev</span>
+                        </div>
+                        <div class="dossier-row">
+                            <span class="dossier-label">Company</span>
+                            <span class="dossier-value">Nutapos</span>
+                        </div>
+                        <div class="dossier-row">
+                            <span class="dossier-label">Core Stack</span>
+                            <span class="dossier-value">Kotlin, Compose, IoT</span>
+                        </div>
+                        <div class="dossier-row">
+                            <span class="dossier-label">Education</span>
+                            <span class="dossier-value">M.TI &mdash; UGM</span>
+                        </div>
+                        <div class="dossier-row">
+                            <span class="dossier-label">Location</span>
+                            <span class="dossier-value">Yogyakarta, Indonesia</span>
+                        </div>
+
+                        <div class="dossier-motto">
+                            &ldquo;Olo manin aso buen si olondo&rdquo;
+                        </div>
+                    </div>
+                </aside>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2>About Me</h2>
-            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-                <h3
-                    style="font-size: 1.5rem; font-weight: 300; font-style: italic; color: var(--accent-primary); margin-bottom: 1.5rem;">
-                    "Olo manin aso buen si olondo"
-                </h3>
-                <p style="font-size: 1.1rem; margin-bottom: 2rem;">
-                    I am a passionate <strong>Mobile Developer</strong> with a Master's degree in Information Technology
-                    from UGM.
-                    Currently serving as the <strong>Lead Mobile Android Developer</strong> at Nutapos, I focus on
-                    creating seamless POS experiences.
-                </p>
-                <!-- <div style="display: flex; justify-content: center; gap: 3rem; margin-top: 3rem;">
-                    <div class="stat">
-                        <h3 class="text-gradient">5+</h3>
-                        <p>Years Experience</p>
-                    </div>
-                    <div class="stat">
-                        <h3 class="text-gradient">20+</h3>
-                        <p>Projects Completed</p>
-                    </div>
-                    <div class="stat">
-                        <h3 class="text-gradient">3.85</h3>
-                        <p>GPA (Cum Laude)</p>
-                    </div>
-                </div> -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section" style="background: var(--bg-secondary);">
-        <div class="container">
-            <h2>Technical Expertise</h2>
-            <div class="skills-grid">
-                <!-- Mobile Dev -->
-                <div class="skill-card">
-                    <i class="fa-brands fa-android skill-icon"></i>
-                    <h3>Android Development</h3>
-                    <p>Expert in <strong>Kotlin</strong> & Java. Proficient with Jetpack Compose, MVVM/MVP Clean
-                        Architecture, Coroutines, Dagger Hilt, and Room Database.</p>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">01 &mdash; About</span>
+                    <h2>Engineering with Clarity &amp; Craft</h2>
                 </div>
 
-                <!-- IoT -->
-                <div class="skill-card">
-                    <i class="fa-solid fa-microchip skill-icon"></i>
-                    <h3>IoT & Hardware</h3>
-                    <p>Experience prototyping with <strong>Arduino, ESP8266, & ESP32</strong>. Integration with sensors
-                        and cloud platforms like Thinger.io.</p>
-                </div>
+                <div class="about-grid">
+                    <div class="card about-main">
+                        <p class="about-lead">
+                            I am a passionate <strong>Mobile Developer</strong> with a Master's degree in Information
+                            Technology from <strong>Universitas Gadjah Mada (UGM)</strong>. Currently serving as the
+                            <strong>Lead Mobile Android Developer</strong> at <strong>Nutapos</strong>, I focus on
+                            architecting reliable, offline-first POS experiences used by thousands of merchants daily.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag tag-gold">Lead Android Dev</span>
+                            <span class="tag">Master of IT (UGM)</span>
+                            <span class="tag">POS Architecture</span>
+                            <span class="tag">IoT Prototyping</span>
+                        </div>
+                    </div>
 
-                <!-- Tools & Backend -->
-                <div class="skill-card">
-                    <i class="fa-solid fa-code-branch skill-icon"></i>
-                    <h3>Tools & Workflow</h3>
-                    <p>Leadership in Agile environments. Proficient with <strong>Git</strong>, CI/CD, Unit Testing.
-                        Familiar with PHP and standard web technologies.</p>
+                    <div class="about-highlights">
+                        <div class="stat-tile is-gold">
+                            <span class="stat-number">6+</span>
+                            <span class="stat-label">Years in Android</span>
+                        </div>
+                        <div class="stat-tile">
+                            <span class="stat-number">Lead</span>
+                            <span class="stat-label">Mobile Div @ Nutapos</span>
+                        </div>
+                        <div class="stat-tile">
+                            <span class="stat-number">M.TI</span>
+                            <span class="stat-label">UGM Yogyakarta</span>
+                        </div>
+                        <div class="stat-tile">
+                            <span class="stat-number">3.85</span>
+                            <span class="stat-label">B.Sc Cum Laude</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Experience Section (Moved before Projects) -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2>Experience & Education</h2>
-            <div class="timeline">
-
-                <!-- Job 1 -->
-                <div class="timeline-item">
-                    <span class="timeline-dot"></span>
-                    <span class="timeline-date">Jan 2021 - Present</span>
-                    <div class="timeline-content">
-                        <h3>Lead Mobile Android Developer</h3>
-                        <h4>Nutapos</h4>
-                        <p>Developing and maintaining the main POS android application. Promoted to Lead in 2024 to
-                            oversee the mobile division, architecture decisions, and code quality.</p>
-                    </div>
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">02 &mdash; Expertise</span>
+                    <h2>Technical Expertise</h2>
+                    <p class="section-subtitle">
+                        From production Android architecture to hardware prototyping and team engineering workflows.
+                    </p>
                 </div>
 
-                <!-- Job 2 -->
-                <div class="timeline-item">
-                    <span class="timeline-dot"></span>
-                    <span class="timeline-date">July 2019 - Nov 2020</span>
-                    <div class="timeline-content">
-                        <h3>Android Developer & Head of Division</h3>
-                        <h4>Thortech Asia Software House</h4>
-                        <p>Led the Android division. Delivered apps for transportation and lifestyle sectors. Managed
-                            client requirements and team deliverables.</p>
-                    </div>
+                <div class="skills-grid">
+                    <!-- Mobile Dev -->
+                    <article class="card skill-card">
+                        <div class="skill-card-top">
+                            <div class="skill-icon-box is-green">
+                                <i class="fa-brands fa-android" aria-hidden="true"></i>
+                            </div>
+                            <span class="skill-index">01</span>
+                        </div>
+                        <h3>Android Development</h3>
+                        <p>
+                            Expert in <strong>Kotlin</strong> &amp; Java. Proficient with Jetpack Compose, MVVM/MVP
+                            Clean Architecture, Coroutines, Dagger Hilt, and Room Database.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Compose</span>
+                            <span class="tag">MVVM</span>
+                            <span class="tag">Hilt</span>
+                            <span class="tag">Room</span>
+                        </div>
+                    </article>
+
+                    <!-- IoT -->
+                    <article class="card skill-card">
+                        <div class="skill-card-top">
+                            <div class="skill-icon-box">
+                                <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+                            </div>
+                            <span class="skill-index">02</span>
+                        </div>
+                        <h3>IoT &amp; Hardware</h3>
+                        <p>
+                            Experience prototyping with <strong>Arduino, ESP8266, &amp; ESP32</strong>. Integration
+                            with sensors, Bluetooth, MQTT/HTTP, and cloud platforms like Thinger.io.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">ESP8266</span>
+                            <span class="tag">Arduino</span>
+                            <span class="tag">MQTT</span>
+                        </div>
+                    </article>
+
+                    <!-- Tools & Workflow -->
+                    <article class="card skill-card">
+                        <div class="skill-card-top">
+                            <div class="skill-icon-box is-dark">
+                                <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+                            </div>
+                            <span class="skill-index">03</span>
+                        </div>
+                        <h3>Tools &amp; Workflow</h3>
+                        <p>
+                            Leadership in Agile environments. Proficient with <strong>Git</strong>, CI/CD pipelines,
+                            and Unit Testing. Familiar with PHP and standard web technologies.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">Agile Lead</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">CI/CD</span>
+                            <span class="tag">Unit Test</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">03 &mdash; Journey</span>
+                    <h2>Experience &amp; Education</h2>
                 </div>
 
-                <!-- Job 3 -->
-                <div class="timeline-item">
-                    <span class="timeline-dot"></span>
-                    <span class="timeline-date">2018 - 2021</span>
-                    <div class="timeline-content">
-                        <h3>Freelance Android Developer</h3>
-                        <h4>Self-Employed</h4>
-                        <p>Worked on diverse projects including Tourism Information Systems and Healthcare monitoring
-                            applications.</p>
-                    </div>
+                <!-- Work Timeline -->
+                <div class="timeline">
+                    <!-- Job 1 -->
+                    <article class="timeline-item">
+                        <span class="timeline-node" aria-hidden="true"></span>
+                        <div class="card timeline-card">
+                            <div class="timeline-meta">
+                                <span class="timeline-company">Nutapos</span>
+                                <span class="tag tag-dark">Jan 2021 &ndash; Present</span>
+                            </div>
+                            <h3>Lead Mobile Android Developer</h3>
+                            <p>
+                                Developing and maintaining the main POS Android application. Promoted to Lead in 2024
+                                to oversee the mobile division, architecture decisions, and code quality.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Job 2 -->
+                    <article class="timeline-item">
+                        <span class="timeline-node" aria-hidden="true"></span>
+                        <div class="card timeline-card">
+                            <div class="timeline-meta">
+                                <span class="timeline-company">Thortech Asia Software House</span>
+                                <span class="tag">July 2019 &ndash; Nov 2020</span>
+                            </div>
+                            <h3>Android Developer &amp; Head of Division</h3>
+                            <p>
+                                Led the Android division. Delivered apps for transportation and lifestyle sectors.
+                                Managed client requirements and team deliverables.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Job 3 -->
+                    <article class="timeline-item">
+                        <span class="timeline-node" aria-hidden="true"></span>
+                        <div class="card timeline-card">
+                            <div class="timeline-meta">
+                                <span class="timeline-company">Self-Employed</span>
+                                <span class="tag">2018 &ndash; 2021</span>
+                            </div>
+                            <h3>Freelance Android Developer</h3>
+                            <p>
+                                Worked on diverse projects including Tourism Information Systems and Healthcare
+                                monitoring applications.
+                            </p>
+                        </div>
+                    </article>
                 </div>
 
                 <!-- Education -->
-                <div class="timeline-item">
-                    <span class="timeline-dot"></span>
-                    <span class="timeline-date">Education</span>
-                    <div class="timeline-content">
+                <p class="subsection-title">
+                    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Academic Background
+                </p>
+                <div class="education-grid">
+                    <article class="card edu-card">
+                        <div class="edu-top">
+                            <span class="tag tag-dark">2022 &ndash; 2024</span>
+                            <span class="tag tag-gold">GPA 3.64 / 4.00</span>
+                        </div>
                         <h3>Master of Information Technology</h3>
-                        <h4>Universitas Gadjah Mada (UGM) - Yogyakarta, 2022-2024</h4>
-                        <p>GPA: 3.64 / 4.00</p>
-                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 0.5rem 0;">
+                        <p class="edu-school">Universitas Gadjah Mada (UGM) &mdash; Yogyakarta</p>
+                    </article>
+
+                    <article class="card edu-card">
+                        <div class="edu-top">
+                            <span class="tag">2015 &ndash; 2019</span>
+                            <span class="tag tag-gold">GPA 3.85 &bull; Cum Laude</span>
+                        </div>
                         <h3>Bachelor of Informatics</h3>
-                        <h4>Universitas Mulawarman - Samarinda, 2015-2019</h4>
-                        <p>GPA: 3.85 / 4.00 (Cum Laude)</p>
-                    </div>
+                        <p class="edu-school">Universitas Mulawarman &mdash; Samarinda</p>
+                    </article>
                 </div>
-
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section" style="background: var(--bg-secondary);">
-        <div class="container">
-            <h2>Featured Projects</h2>
-            <div class="projects-grid">
-
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <div class="project-image"
-                        style="background: linear-gradient(to bottom right, #1e293b, #0f172a); display: flex; align-items: center; justify-content: center;">
-                        <i class="fa-solid fa-cash-register" style="font-size: 3rem; color: #3b82f6;"></i>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">Kotlin</span>
-                            <span class="tag">MVVM</span>
-                            <span class="tag">Lead Role</span>
-                        </div>
-                        <h3>Nutapos POS</h3>
-                        <p>Lead developer for the core Point of Sale application used by thousands of merchants.
-                            Implemented offline-first architecture and complex transaction handling.</p>
-                        <!-- <div class="project-links">
-                            <a href="#" title="View Details"><i class="fa-solid fa-arrow-up-right-from-square link-icon"></i></a>
-                        </div> -->
-                    </div>
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">04 &mdash; Selected Work</span>
+                    <h2>Featured Projects</h2>
+                    <p class="section-subtitle">
+                        Highlights across commercial POS platforms, connected IoT devices, and regional tourism apps.
+                    </p>
                 </div>
 
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <div class="project-image"
-                        style="background: linear-gradient(to bottom right, #1e293b, #0f172a); display: flex; align-items: center; justify-content: center;">
-                        <i class="fa-solid fa-water" style="font-size: 3rem; color: #22c55e;"></i>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">IoT</span>
-                            <span class="tag">Android</span>
-                            <span class="tag">Thinger.io</span>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="card project-card">
+                        <div class="project-banner theme-forest">
+                            <span class="project-code">PRJ // 01</span>
+                            <i class="fa-solid fa-cash-register project-icon" aria-hidden="true"></i>
                         </div>
-                        <h3>DrainApponic</h3>
-                        <p>Automated hydroponic drainage system. Mobile app controls water levels and monitors sensor
-                            data in real-time via MQTT/HTTP.</p>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <div class="project-image"
-                        style="background: linear-gradient(to bottom right, #1e293b, #0f172a); display: flex; align-items: center; justify-content: center;">
-                        <i class="fa-solid fa-map-location-dot" style="font-size: 3rem; color: #f59e0b;"></i>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">Android</span>
-                            <span class="tag">Maps API</span>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag tag-gold">Lead Role</span>
+                                <span class="tag">Kotlin</span>
+                                <span class="tag">MVVM</span>
+                            </div>
+                            <h3>Nutapos POS</h3>
+                            <p>
+                                Lead developer for the core Point of Sale application used by thousands of merchants.
+                                Implemented offline-first architecture and complex transaction handling.
+                            </p>
                         </div>
-                        <h3>Tourism Apps</h3>
-                        <p>Developed 'Kedang Ipil Yok!' and 'Desa Wisata Kedang Ipil' to promote local tourism with
-                            interactive maps and guides.</p>
-                    </div>
-                </div>
+                    </article>
 
-                <!-- Project 4 -->
-                <div class="project-card">
-                    <div class="project-image"
-                        style="background: linear-gradient(to bottom right, #1e293b, #0f172a); display: flex; align-items: center; justify-content: center;">
-                        <i class="fa-regular fa-lightbulb" style="font-size: 3rem; color: #6366f1;"></i>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">IoT</span>
-                            <span class="tag">Bluetooth</span>
+                    <!-- Project 2 -->
+                    <article class="card project-card">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 02</span>
+                            <img src="img/portfolio/drainapponic-hardware.jpg"
+                                alt="DrainApponic hydroponic drainage physical prototype with NodeMCU and sensors"
+                                class="project-media" loading="lazy"
+                                data-lightbox-caption="DrainApponic — Automated Hydroponic Drainage Prototype">
                         </div>
-                        <h3>BlueNo Smart Lamp</h3>
-                        <p>A smart home solution allowing users to control lighting locally via Bluetooth using an
-                            Android app and NodeMCU.</p>
-                    </div>
-                </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag">IoT</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">NodeMCU</span>
+                                <span class="tag">Thinger.io</span>
+                            </div>
+                            <h3>DrainApponic</h3>
+                            <p>
+                                Automated hydroponic drainage system. Mobile app controls water levels and monitors
+                                sensor data in real-time via MQTT/HTTP.
+                            </p>
+                        </div>
+                    </article>
 
+                    <!-- Project 3 -->
+                    <article class="card project-card">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 03</span>
+                            <img src="img/portfolio/kedang-ipil.jpg"
+                                alt="Kedang Ipil yok! Android tourism app on Google Play Store"
+                                class="project-media align-top" loading="lazy"
+                                data-lightbox-caption="Kedang Ipil yok! — Local Tourism Guide Android App">
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag">Android</span>
+                                <span class="tag">Maps API</span>
+                                <span class="tag">Play Store</span>
+                            </div>
+                            <h3>Kedang Ipil Tourism Apps</h3>
+                            <p>
+                                Developed 'Kedang Ipil Yok!' and 'Desa Wisata Kedang Ipil' to promote local tourism
+                                with interactive maps, destinations, and travel guides.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="card project-card">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 04</span>
+                            <img src="img/portfolio/smart-lamp-demo.jpg"
+                                alt="BlueNo Smart Lamp controlled by Android app over Bluetooth with NodeMCU"
+                                class="project-media" loading="lazy"
+                                data-lightbox-caption="BlueNo Smart Lamp — Android Bluetooth Control & NodeMCU">
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag">IoT</span>
+                                <span class="tag">Bluetooth</span>
+                                <span class="tag">NodeMCU</span>
+                            </div>
+                            <h3>BlueNo Smart Lamp</h3>
+                            <p>
+                                A smart home solution allowing users to control lighting locally via Bluetooth using
+                                an Android app, HC-05 module, and NodeMCU.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="card project-card">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 05</span>
+                            <img src="img/portfolio/pinbar-app.jpg"
+                                alt="PINBAR Perawatan Gagal Jantung healthcare Android app on Google Play Store"
+                                class="project-media align-top" loading="lazy"
+                                data-lightbox-caption="PINBAR — Heart Failure Care & Monitoring Android App">
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag">Android</span>
+                                <span class="tag">Healthcare</span>
+                                <span class="tag">Play Store</span>
+                            </div>
+                            <h3>PINBAR (Heart Failure Care)</h3>
+                            <p>
+                                Healthcare monitoring and patient education Android application built to assist
+                                heart failure care routines and daily tracking.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="card project-card">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 06</span>
+                            <img src="img/portfolio/arfacorp-production.jpg"
+                                alt="Arfacorp Production System enterprise Android app on Google Play Store"
+                                class="project-media align-top" loading="lazy"
+                                data-lightbox-caption="Arfacorp Production System — Enterprise Android App">
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag">Android</span>
+                                <span class="tag">Enterprise</span>
+                                <span class="tag">Play Store</span>
+                            </div>
+                            <h3>Arfacorp Production System</h3>
+                            <p>
+                                Enterprise mobile application for production tracking and operational reporting,
+                                published on Google Play Store for internal field teams.
+                            </p>
+                        </div>
+                    </article>
+                </div>
             </div>
+        </section>
 
-            <!-- <div style="text-align: center; margin-top: 3rem;">
-                <a href="https://github.com/yusriyadi" class="btn btn-outline" target="_blank"><i
-                        class="fa-brands fa-github"></i> View More on GitHub</a>
-            </div> -->
-        </div>
-    </section>
-
-    <!-- Free Tools Section -->
-    <section id="tools" class="section" style="background: var(--bg-primary);">
-        <div class="container">
-            <h2>Free Tools</h2>
-            <p style="text-align: center; max-width: 600px; margin: -2rem auto 3rem; color: var(--text-secondary);">
-                Handy web tools I built — free to use, no sign-up needed.
-            </p>
-            <div class="tools-grid">
-
-                <!-- Tool 1: Markdown Opener -->
-                <div class="tool-card">
-                    <div class="tool-icon-wrapper">
-                        <i class="fa-solid fa-markdown" style="font-size: 2rem; color: #fff;"></i>
-                    </div>
-                    <h3>Markdown Opener</h3>
-                    <p>Open, preview, and render Markdown files right in your browser. No uploads, no servers — everything stays local.</p>
-                    <div class="tool-tags">
-                        <span class="tag">Markdown</span>
-                        <span class="tag">Preview</span>
-                        <span class="tag">Local</span>
-                    </div>
-                    <a href="tools/md-opener/index.html" target="_blank" class="btn tool-btn">Open Tool →</a>
+        <!-- Free Tools Section -->
+        <section id="tools" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">05 &mdash; Free Utilities</span>
+                    <h2>Free Tools</h2>
+                    <p class="section-subtitle">
+                        Handy web tools I built &mdash; free to use, runs locally in your browser, no sign-up needed.
+                    </p>
                 </div>
 
-                <!-- Tool 2: Mermaid Diagram Viewer -->
-                <div class="tool-card">
-                    <div class="tool-icon-wrapper" style="background: linear-gradient(135deg, #059669, #10b981);">
-                        <i class="fa-solid fa-diagram-project" style="font-size: 2rem; color: #fff;"></i>
-                    </div>
-                    <h3>Mermaid Diagram Viewer</h3>
-                    <p>Render Mermaid.js diagrams from URL or raw code. Perfect for visualizing architecture, flows, and charts on the fly.</p>
-                    <div class="tool-tags">
-                        <span class="tag">Diagram</span>
-                        <span class="tag">Mermaid.js</span>
-                        <span class="tag">Visual</span>
-                    </div>
-                    <a href="tools/mermaid-viewer.html" target="_blank" class="btn tool-btn">Open Tool →</a>
-                </div>
-                
-                <!-- Tool 2: JSON -->
-                <div class="tool-card">
-                    <div class="tool-icon-wrapper" style="background: linear-gradient(135deg, #059669, #10b981);">
-                        <i class="fa-solid fa-diagram-project" style="font-size: 2rem; color: #fff;"></i>
-                    </div>
-                    <h3>Nested JSON Pretty Printer</h3>
-                    <p>Paste JSON or choose a .json/.txt file. Any string containing a JSON object or array will be automatically decoded recursively.</p>
-                    <div class="tool-tags">
-                        <span class="tag">JSON</span>
-                        <span class="tag">JSON Prettier</span>
-                        <span class="tag">Formated</span>
-                    </div>
-                    <a href="tools/nested-json-pretty-printer.html" target="_blank" class="btn tool-btn">Open Tool →</a>
-                </div>
+                <div class="tools-grid">
+                    <!-- Tool 1: Markdown Opener -->
+                    <article class="card tool-card">
+                        <div class="tool-header">
+                            <div class="tool-icon">
+                                <i class="fa-brands fa-markdown" aria-hidden="true"></i>
+                            </div>
+                            <span class="tool-badge">Local</span>
+                        </div>
+                        <h3>Markdown Opener</h3>
+                        <p>
+                            Open, preview, and render Markdown files right in your browser. No uploads, no servers
+                            &mdash; everything stays local.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">Markdown</span>
+                            <span class="tag">Preview</span>
+                        </div>
+                        <a href="tools/md-opener/index.html" target="_blank" rel="noopener"
+                            class="btn btn-primary tool-btn">
+                            Open Tool <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </article>
 
-                <!-- Tool 3: Excalidraw -->
-                <!-- <div class="tool-card">
-                    <div class="tool-icon-wrapper" style="background: linear-gradient(135deg, #7c3aed, #a855f7);">
-                        <i class="fa-solid fa-pencil" style="font-size: 2rem; color: #fff;"></i>
-                    </div>
-                    <h3>Excalidraw</h3>
-                    <p>Virtual whiteboard for sketching diagrams and wireframes. A feature-packed drawing tool with real-time collaboration support.</p>
-                    <div class="tool-tags">
-                        <span class="tag">Whiteboard</span>
-                        <span class="tag">Diagrams</span>
-                        <span class="tag">Drawing</span>
-                    </div>
-                    <a href="tools/excalidraw/index.html" target="_blank" class="btn tool-btn">Open Tool →</a>
-                </div> -->
+                    <!-- Tool 2: Mermaid Diagram Viewer -->
+                    <article class="card tool-card">
+                        <div class="tool-header">
+                            <div class="tool-icon">
+                                <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+                            </div>
+                            <span class="tool-badge">Visual</span>
+                        </div>
+                        <h3>Mermaid Diagram Viewer</h3>
+                        <p>
+                            Render Mermaid.js diagrams from URL or raw code. Perfect for visualizing architecture,
+                            flows, and charts on the fly.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">Diagram</span>
+                            <span class="tag">Mermaid.js</span>
+                        </div>
+                        <a href="tools/mermaid-viewer.html" target="_blank" rel="noopener"
+                            class="btn btn-primary tool-btn">
+                            Open Tool <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </article>
 
+                    <!-- Tool 3: Nested JSON Pretty Printer -->
+                    <article class="card tool-card">
+                        <div class="tool-header">
+                            <div class="tool-icon">
+                                <i class="fa-solid fa-file-code" aria-hidden="true"></i>
+                            </div>
+                            <span class="tool-badge">Parser</span>
+                        </div>
+                        <h3>Nested JSON Pretty Printer</h3>
+                        <p>
+                            Paste JSON or choose a .json/.txt file. Any string containing a JSON object or array will
+                            be automatically decoded recursively.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">JSON</span>
+                            <span class="tag">Pretty Print</span>
+                            <span class="tag">Formatted</span>
+                        </div>
+                        <a href="tools/nested-json-pretty-printer.html" target="_blank" rel="noopener"
+                            class="btn btn-primary tool-btn">
+                            Open Tool <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </article>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Contact & Footer -->
     <footer id="contact" class="footer">
         <div class="container">
-            <div class="footer-content">
-
-                <div style="flex: 2;">
-                    <a href="#" class="logo" style="margin-bottom: 1rem; display: block;">Yusriyadi<span
-                            class="text-gradient">.</span></a>
-                    <p style="max-width: 400px;">
-                        I'm always open to discussing new projects, creative ideas or opportunities to be part of your
+            <div class="footer-grid">
+                <div>
+                    <a href="#home" class="brand">
+                        <span class="brand-mark" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 5.5L12 13L18 5.5M12 13V19" stroke="#EEF6F0" stroke-width="2.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <circle cx="18.5" cy="18.5" r="2.5" fill="#ECC44E" stroke="#112D1D"
+                                    stroke-width="1.2" />
+                            </svg>
+                        </span>
+                        <span>Yusriyadi<span class="brand-dot">.</span></span>
+                    </a>
+                    <p class="footer-desc">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your
                         visions.
                     </p>
                     <div class="social-links">
-                        <a href="https://github.com/yusriyadi" class="social-btn" target="_blank"><i
-                                class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/yusri23" class="social-btn" target="_blank"><i
-                                class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="mailto:yusriyadi23@gmail.com" class="social-btn"><i
-                                class="fa-regular fa-envelope"></i></a>
-                        <a href="https://instagram.com/yusri_id" class="social-btn" target="_blank"><i
-                                class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/yusriyadi" class="social-btn" target="_blank" rel="noopener"
+                            aria-label="GitHub">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/yusri23" class="social-btn" target="_blank" rel="noopener"
+                            aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:yusriyadi23@gmail.com" class="social-btn" aria-label="Email">
+                            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://instagram.com/yusri_id" class="social-btn" target="_blank" rel="noopener"
+                            aria-label="Instagram">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
                     </div>
                 </div>
 
                 <div>
                     <h3>Contact Info</h3>
-                    <ul style="color: var(--text-secondary); line-height: 2;">
-                        <li><i class="fa-solid fa-location-dot" style="width: 20px; color: var(--accent-primary);"></i>
-                            Yogyakarta, Indonesia</li>
-                        <li><i class="fa-solid fa-phone" style="width: 20px; color: var(--accent-primary);"></i> +62
+                    <ul class="footer-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <span>Yogyakarta, Indonesia</span>
                         </li>
-                        <li><i class="fa-solid fa-envelope" style="width: 20px; color: var(--accent-primary);"></i>
-                            yusriyadi23@gmail.com</li>
+                        <li>
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            <span>+62</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:yusriyadi23@gmail.com">yusriyadi23@gmail.com</a>
+                        </li>
                     </ul>
                 </div>
 
                 <div>
                     <h3>Quick Links</h3>
-                    <ul style="color: var(--text-secondary); line-height: 2;">
-                        <!-- <li><a href="nuta-log/index.html">Log Tools Dashboard</a></li> -->
-                        <li><a href="https://sites.google.com/view/porto-yusri">Previous Portfolio</a></li>
+                    <ul class="footer-list">
+                        <li>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            <a href="https://sites.google.com/view/porto-yusri" target="_blank" rel="noopener">Previous
+                                Portfolio</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-wrench" aria-hidden="true"></i>
+                            <a href="#tools">Free Web Tools</a>
+                        </li>
                     </ul>
                 </div>
-
             </div>
 
-            <div class="copyright">
-                <p>&copy; 2025 Yusriyadi. All Rights Reserved. Designed with <span style="color: red;">&hearts;</span>
-                    and Code.</p>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Yusriyadi. All Rights Reserved.</p>
+                <p>Built with Vanilla HTML &amp; CSS.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Smooth Scroll Script -->
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image preview">
+        <div class="lightbox-dialog">
+            <div class="lightbox-bar">
+                <span id="lightboxCaption">Preview</span>
+                <button type="button" class="lightbox-close" id="lightboxClose">ESC / CLOSE</button>
+            </div>
+            <img src="" alt="" class="lightbox-img" id="lightboxImg">
+        </div>
+    </div>
+
+    <!-- Lightweight Vanilla JS: Mobile Menu & Project Lightbox -->
     <script>
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
+        (function () {
+            const navToggle = document.getElementById('navToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            if (navToggle && navLinks) {
+                navToggle.addEventListener('click', function () {
+                    const isOpen = navLinks.classList.toggle('is-open');
+                    navToggle.setAttribute('aria-expanded', String(isOpen));
+                });
+
+                navLinks.querySelectorAll('a').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        navLinks.classList.remove('is-open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            const lightboxClose = document.getElementById('lightboxClose');
+
+            function closeLightbox() {
+                if (lightbox) lightbox.classList.remove('is-open');
+            }
+
+            document.querySelectorAll('.project-media').forEach(function (img) {
+                img.addEventListener('click', function () {
+                    if (!lightbox || !lightboxImg) return;
+                    lightboxImg.src = img.src;
+                    lightboxImg.alt = img.alt;
+                    if (lightboxCaption) {
+                        lightboxCaption.textContent = img.getAttribute('data-lightbox-caption') || img.alt;
+                    }
+                    lightbox.classList.add('is-open');
                 });
             });
-        });
+
+            if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+            if (lightbox) {
+                lightbox.addEventListener('click', function (e) {
+                    if (e.target === lightbox) closeLightbox();
+                });
+            }
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeLightbox();
+            });
+        })();
     </script>
 
 </body>
