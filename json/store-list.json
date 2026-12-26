@@ -153,6 +153,31 @@
           "apkUrl": "https://github.com/yusriyadi/markdown-open/releases/download/v1.1.1/Markdown-Open-1.1.1-android-arm64-release-local-signed.apk"
         }
       ]
+    },
+    {
+      "id": "network-tabula",
+      "name": "Network Tabula",
+      "packageName": "com.tellabs.networktabula",
+      "description": "Read-only Android daily app data usage monitor (Proof of Concept). Uses only Usage Access permission with no internet, VPN, Accessibility, analytics, ads, or root required.",
+      "iconUrl": null,
+      "repositoryUrl": "https://github.com/yusriyadi/network-tabula",
+      "releases": [
+        {
+          "tag": "v0.1.1-m1",
+          "versionName": "0.1.1-m1",
+          "versionCode": 2,
+          "releasedAt": "2026-12-26",
+          "minSdk": 26,
+          "changelog": [
+            "Initial Milestone 1 API Probe implementation for reading daily per-app data usage statistics in read-only mode.",
+            "Minimal Jetpack Compose (Material 3) interface with updated TransportCard color consistency on ProbeScreen.",
+            "Requires only Usage Access (PACKAGE_USAGE_STATS) permission with no INTERNET, READ_PHONE_STATE, QUERY_ALL_PACKAGES, VPNService, AccessibilityService, analytics, ads, or root.",
+            "Known limitations: cellular totals may read 0 or incomplete on Android 8.0-9 (API 26-28) without READ_PHONE_STATE (explicit UI notice shown), and some UIDs on Android 11+ (API 30+) may appear as Unresolved UID <n> without QUERY_ALL_PACKAGES.",
+            "Release APK built with R8 minification and resource shrinking (~926 KB), signed with debug signing config for testing/sideloading; enable Usage Access after installing."
+          ],
+          "apkUrl": "https://github.com/yusriyadi/network-tabula/releases/download/v0.1.1-m1/network-tabula-v0.1.1.apk"
+        }
+      ]
     }
   ]
 }
