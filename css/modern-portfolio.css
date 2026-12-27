@@ -1017,6 +1017,10 @@ strong {
     z-index: 1;
 }
 
+.project-slide.align-top {
+    object-position: center top;
+}
+
 .project-card:hover .project-slide.is-active {
     transform: scale(1.02);
 }
@@ -1317,6 +1321,10 @@ strong {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.detail-thumb img.align-top {
+    object-position: center top;
 }
 
 .detail-thumb-label {
