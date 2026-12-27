@@ -561,9 +561,24 @@
                     </p>
                 </div>
 
+                <div class="projects-filter" role="tablist" aria-label="Filter projects by category">
+                    <button type="button" class="filter-pill is-active" data-project-filter="all" aria-selected="true">
+                        All <span class="filter-count">14</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-project-filter="android" aria-selected="false">
+                        Android <span class="filter-count">10</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-project-filter="web" aria-selected="false">
+                        Web &amp; 3D <span class="filter-count">2</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-project-filter="iot" aria-selected="false">
+                        IoT <span class="filter-count">2</span>
+                    </button>
+                </div>
+
                 <div class="projects-grid">
                     <!-- Project 1: Optimizie (Featured Multi-Image Spotlight) -->
-                    <article class="card project-card project-card--wide">
+                    <article class="card project-card project-card--wide" data-project-category="web">
                         <div class="project-banner has-media">
                             <span class="project-code">PRJ // 01</span>
                             <span class="project-badge-count" data-carousel-count>1 / 4</span>
@@ -642,7 +657,7 @@
                     </article>
 
                     <!-- Project 2: TABULA (Featured Multi-Image Spotlight) -->
-                    <article class="card project-card project-card--wide">
+                    <article class="card project-card project-card--wide" data-project-category="web">
                         <div class="project-banner has-media">
                             <span class="project-code">PRJ // 02</span>
                             <span class="project-badge-count" data-carousel-count>1 / 4</span>
@@ -719,10 +734,376 @@
                         </div>
                     </article>
 
-                    <!-- Project 3 -->
-                    <article class="card project-card">
-                        <div class="project-banner theme-forest">
+                    <!-- Project 3: LocalGuard -->
+                    <article class="card project-card" data-project-category="android">
+                        <div class="project-banner has-media">
                             <span class="project-code">PRJ // 03</span>
+                            <span class="project-badge-count" data-carousel-count>1 / 2</span>
+                            <div class="project-carousel project-carousel--mobile" data-carousel data-gallery-id="localguard">
+                                <img src="img/portfolio/localguard-1.jpg"
+                                    alt="LocalGuard — Root-free Android firewall dashboard with on-device VPN toggle"
+                                    class="project-slide is-active" loading="lazy"
+                                    data-slide-label="Kontrol Firewall"
+                                    data-lightbox-caption="LocalGuard — Kontrol Jaringan & On-Device VPN (Tanpa Root)">
+                                <img src="img/portfolio/localguard-2.jpg"
+                                    alt="LocalGuard — Per-app internet access rule toggles"
+                                    class="project-slide" loading="lazy"
+                                    data-slide-label="Aturan Per Aplikasi"
+                                    data-lightbox-caption="LocalGuard — Pengaturan Akses Internet Per Aplikasi">
+
+                                <button type="button" class="carousel-btn carousel-btn--prev" data-carousel-prev
+                                    aria-label="Previous screenshot">
+                                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next
+                                    aria-label="Next screenshot">
+                                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="carousel-footer">
+                                    <span class="carousel-caption-pill" data-carousel-label>Kontrol Firewall</span>
+                                    <div class="carousel-dots" role="tablist" aria-label="Choose screenshot">
+                                        <button type="button" class="carousel-dot is-active" data-carousel-dot="0"
+                                            aria-label="Screenshot 1" aria-selected="true"></button>
+                                        <button type="button" class="carousel-dot" data-carousel-dot="1"
+                                            aria-label="Screenshot 2" aria-selected="false"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag tag-gold">v0.2.0</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">VPN Firewall</span>
+                                <span class="tag">No Root</span>
+                            </div>
+                            <h3>LocalGuard</h3>
+                            <p>
+                                Root-free Android firewall that controls internet access per app using an on-device
+                                VPN, with locally saved rules and no remote VPN server.
+                            </p>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-gold btn-sm" data-project-detail="localguard">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Detail Proyek
+                                </button>
+                                <a href="https://github.com/yusriyadi/localguard" target="_blank" rel="noopener"
+                                    class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: AppFin -->
+                    <article class="card project-card" data-project-category="android">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 04</span>
+                            <span class="project-badge-count" data-carousel-count>1 / 2</span>
+                            <div class="project-carousel project-carousel--mobile" data-carousel data-gallery-id="appfin">
+                                <img src="img/portfolio/appfin-1.jpg"
+                                    alt="AppFin — Active apps list with batch force stop button"
+                                    class="project-slide is-active" loading="lazy"
+                                    data-slide-label="Daftar Aplikasi Aktif"
+                                    data-lightbox-caption="AppFin — Daftar Aplikasi Aktif & Hentikan Semua (Batch Force Stop)">
+                                <img src="img/portfolio/appfin-2.jpg"
+                                    alt="AppFin — Accessibility service status and list display settings"
+                                    class="project-slide" loading="lazy"
+                                    data-slide-label="Pengaturan Accessibility"
+                                    data-lightbox-caption="AppFin — Status Accessibility & Pengaturan Tampilan Daftar">
+
+                                <button type="button" class="carousel-btn carousel-btn--prev" data-carousel-prev
+                                    aria-label="Previous screenshot">
+                                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next
+                                    aria-label="Next screenshot">
+                                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="carousel-footer">
+                                    <span class="carousel-caption-pill" data-carousel-label>Daftar Aplikasi Aktif</span>
+                                    <div class="carousel-dots" role="tablist" aria-label="Choose screenshot">
+                                        <button type="button" class="carousel-dot is-active" data-carousel-dot="0"
+                                            aria-label="Screenshot 1" aria-selected="true"></button>
+                                        <button type="button" class="carousel-dot" data-carousel-dot="1"
+                                            aria-label="Screenshot 2" aria-selected="false"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag tag-gold">v0.1.0</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">Accessibility</span>
+                                <span class="tag">No Root</span>
+                            </div>
+                            <h3>AppFin</h3>
+                            <p>
+                                Force stop Android apps individually or in batches using Accessibility, with app
+                                exclusions, session results, and cancellation &mdash; no root or Shizuku required.
+                            </p>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-gold btn-sm" data-project-detail="appfin">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Detail Proyek
+                                </button>
+                                <a href="https://github.com/yusriyadi/appfin" target="_blank" rel="noopener"
+                                    class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Tellauncher -->
+                    <article class="card project-card" data-project-category="android">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 05</span>
+                            <span class="project-badge-count" data-carousel-count>1 / 2</span>
+                            <div class="project-carousel project-carousel--mobile" data-carousel data-gallery-id="tellauncher">
+                                <img src="img/portfolio/tellauncher-1.jpg"
+                                    alt="Tellauncher — Quiet minimalist Android home screen with clock and date"
+                                    class="project-slide is-active" loading="lazy"
+                                    data-slide-label="Quiet Home Screen"
+                                    data-lightbox-caption="Tellauncher — Minimalist Quiet Home Screen">
+                                <img src="img/portfolio/tellauncher-2.jpg"
+                                    alt="Tellauncher — Clean searchable app drawer"
+                                    class="project-slide" loading="lazy"
+                                    data-slide-label="Searchable App Drawer"
+                                    data-lightbox-caption="Tellauncher — Searchable App Drawer & Custom Shelves">
+
+                                <button type="button" class="carousel-btn carousel-btn--prev" data-carousel-prev
+                                    aria-label="Previous screenshot">
+                                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next
+                                    aria-label="Next screenshot">
+                                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="carousel-footer">
+                                    <span class="carousel-caption-pill" data-carousel-label>Quiet Home Screen</span>
+                                    <div class="carousel-dots" role="tablist" aria-label="Choose screenshot">
+                                        <button type="button" class="carousel-dot is-active" data-carousel-dot="0"
+                                            aria-label="Screenshot 1" aria-selected="true"></button>
+                                        <button type="button" class="carousel-dot" data-carousel-dot="1"
+                                            aria-label="Screenshot 2" aria-selected="false"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag tag-gold">v0.5.1</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">Launcher</span>
+                                <span class="tag">Offline</span>
+                            </div>
+                            <h3>Tellauncher</h3>
+                            <p>
+                                Minimalist Android launcher with a quiet Home screen, searchable apps, draggable
+                                custom shelves, protected apps, and JSON settings backup. No accounts required.
+                            </p>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-gold btn-sm" data-project-detail="tellauncher">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Detail Proyek
+                                </button>
+                                <a href="https://github.com/yusriyadi/tellauncher" target="_blank" rel="noopener"
+                                    class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: TellApps Shelf -->
+                    <article class="card project-card" data-project-category="android">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 06</span>
+                            <span class="project-badge-count" data-carousel-count>1 / 2</span>
+                            <div class="project-carousel project-carousel--mobile" data-carousel data-gallery-id="tellapps-shelf">
+                                <img src="img/portfolio/tellapps-shelf-1.jpg"
+                                    alt="TellApps Shelf — Android app catalog with search and installation status"
+                                    class="project-slide is-active" loading="lazy"
+                                    data-slide-label="Katalog Aplikasi"
+                                    data-lightbox-caption="TellApps Shelf — Katalog Aplikasi & Status Pemasangan">
+                                <img src="img/portfolio/tellapps-shelf-2.jpg"
+                                    alt="TellApps Shelf — App detail screen with open button, repo link, and release history"
+                                    class="project-slide" loading="lazy"
+                                    data-slide-label="Detail & Riwayat Rilis"
+                                    data-lightbox-caption="TellApps Shelf — Detail Aplikasi, Tautan Repo & Riwayat Rilis">
+
+                                <button type="button" class="carousel-btn carousel-btn--prev" data-carousel-prev
+                                    aria-label="Previous screenshot">
+                                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next
+                                    aria-label="Next screenshot">
+                                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="carousel-footer">
+                                    <span class="carousel-caption-pill" data-carousel-label>Katalog Aplikasi</span>
+                                    <div class="carousel-dots" role="tablist" aria-label="Choose screenshot">
+                                        <button type="button" class="carousel-dot is-active" data-carousel-dot="0"
+                                            aria-label="Screenshot 1" aria-selected="true"></button>
+                                        <button type="button" class="carousel-dot" data-carousel-dot="1"
+                                            aria-label="Screenshot 2" aria-selected="false"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag tag-gold">v0.2.0</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">App Store Client</span>
+                                <span class="tag">Offline Catalog</span>
+                            </div>
+                            <h3>TellApps Shelf</h3>
+                            <p>
+                                Browse Android apps, read release notes, download APKs, and launch the system
+                                installer &mdash; with offline catalog sync, update detection, and light/dark themes.
+                            </p>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-gold btn-sm" data-project-detail="tellapps-shelf">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Detail Proyek
+                                </button>
+                                <a href="https://github.com/yusriyadi/tellapps-shelf" target="_blank" rel="noopener"
+                                    class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 7: Markdown Open -->
+                    <article class="card project-card" data-project-category="android">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 07</span>
+                            <span class="project-badge-count" data-carousel-count>1 / 2</span>
+                            <div class="project-carousel project-carousel--mobile" data-carousel data-gallery-id="markdown-open">
+                                <img src="img/portfolio/markdown-open-1.jpg"
+                                    alt="Markdown Open — Offline Markdown rendering with interactive Mermaid diagram zoom controls"
+                                    class="project-slide is-active" loading="lazy"
+                                    data-slide-label="Markdown & Mermaid"
+                                    data-lightbox-caption="Markdown Open — Render Markdown Offline & Diagram Mermaid (Zoom/Fit)">
+                                <img src="img/portfolio/markdown-open-2.jpg"
+                                    alt="Markdown Open — Rendered Markdown tables and syntax-highlighted Kotlin code block"
+                                    class="project-slide" loading="lazy"
+                                    data-slide-label="Tabel & Syntax Highlight"
+                                    data-lightbox-caption="Markdown Open — Tabel Markdown, Syntax Highlighting & Export PDF">
+
+                                <button type="button" class="carousel-btn carousel-btn--prev" data-carousel-prev
+                                    aria-label="Previous screenshot">
+                                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next
+                                    aria-label="Next screenshot">
+                                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="carousel-footer">
+                                    <span class="carousel-caption-pill" data-carousel-label>Markdown &amp; Mermaid</span>
+                                    <div class="carousel-dots" role="tablist" aria-label="Choose screenshot">
+                                        <button type="button" class="carousel-dot is-active" data-carousel-dot="0"
+                                            aria-label="Screenshot 1" aria-selected="true"></button>
+                                        <button type="button" class="carousel-dot" data-carousel-dot="1"
+                                            aria-label="Screenshot 2" aria-selected="false"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag tag-gold">v1.1.1</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">Markdown</span>
+                                <span class="tag">Mermaid</span>
+                            </div>
+                            <h3>Markdown Open</h3>
+                            <p>
+                                Offline Markdown viewer with syntax highlighting, zoomable/scrollable Mermaid
+                                diagrams, Open With/Share support, and PDF export via Android print dialog.
+                            </p>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-gold btn-sm" data-project-detail="markdown-open">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Detail Proyek
+                                </button>
+                                <a href="https://github.com/yusriyadi/markdown-open" target="_blank" rel="noopener"
+                                    class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 8: Network Tabula -->
+                    <article class="card project-card" data-project-category="android">
+                        <div class="project-banner has-media">
+                            <span class="project-code">PRJ // 08</span>
+                            <span class="project-badge-count" data-carousel-count>1 / 2</span>
+                            <div class="project-carousel project-carousel--mobile" data-carousel data-gallery-id="network-tabula">
+                                <img src="img/portfolio/network-tabula-1.jpg"
+                                    alt="Network Tabula — Daily app data usage probe showing Wi-Fi/Mobile totals and diagnostics"
+                                    class="project-slide is-active" loading="lazy"
+                                    data-slide-label="Data Usage Probe"
+                                    data-lightbox-caption="Network Tabula — Ringkasan Pemakaian Data Harian & Probe Diagnostics">
+                                <img src="img/portfolio/network-tabula-2.jpg"
+                                    alt="Network Tabula — Per-app and UID network usage breakdown list"
+                                    class="project-slide" loading="lazy"
+                                    data-slide-label="Apps & UIDs Breakdown"
+                                    data-lightbox-caption="Network Tabula — Rincian Pemakaian Wi-Fi & Mobile per Aplikasi/UID">
+
+                                <button type="button" class="carousel-btn carousel-btn--prev" data-carousel-prev
+                                    aria-label="Previous screenshot">
+                                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next
+                                    aria-label="Next screenshot">
+                                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="carousel-footer">
+                                    <span class="carousel-caption-pill" data-carousel-label>Data Usage Probe</span>
+                                    <div class="carousel-dots" role="tablist" aria-label="Choose screenshot">
+                                        <button type="button" class="carousel-dot is-active" data-carousel-dot="0"
+                                            aria-label="Screenshot 1" aria-selected="true"></button>
+                                        <button type="button" class="carousel-dot" data-carousel-dot="1"
+                                            aria-label="Screenshot 2" aria-selected="false"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="tag-list">
+                                <span class="tag tag-gold">v0.1.1-m1</span>
+                                <span class="tag">Jetpack Compose</span>
+                                <span class="tag">Material 3</span>
+                                <span class="tag">Read-Only</span>
+                            </div>
+                            <h3>Network Tabula</h3>
+                            <p>
+                                Read-only Android daily app data usage monitor built with Jetpack Compose. Uses only
+                                Usage Access permission &mdash; zero internet, VPN, analytics, ads, or root.
+                            </p>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-gold btn-sm" data-project-detail="network-tabula">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Detail Proyek
+                                </button>
+                                <a href="https://github.com/yusriyadi/network-tabula" target="_blank" rel="noopener"
+                                    class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 9 -->
+                    <article class="card project-card" data-project-category="android">
+                        <div class="project-banner theme-forest">
+                            <span class="project-code">PRJ // 09</span>
                             <i class="fa-solid fa-cash-register project-icon" aria-hidden="true"></i>
                         </div>
                         <div class="project-content">
@@ -739,10 +1120,10 @@
                         </div>
                     </article>
 
-                    <!-- Project 4 -->
-                    <article class="card project-card">
+                    <!-- Project 10 -->
+                    <article class="card project-card" data-project-category="iot">
                         <div class="project-banner has-media">
-                            <span class="project-code">PRJ // 04</span>
+                            <span class="project-code">PRJ // 10</span>
                             <img src="img/portfolio/drainapponic-hardware.jpg"
                                 alt="DrainApponic hydroponic drainage physical prototype with NodeMCU and sensors"
                                 class="project-media" loading="lazy"
@@ -763,10 +1144,10 @@
                         </div>
                     </article>
 
-                    <!-- Project 5 -->
-                    <article class="card project-card">
+                    <!-- Project 11 -->
+                    <article class="card project-card" data-project-category="android">
                         <div class="project-banner has-media">
-                            <span class="project-code">PRJ // 05</span>
+                            <span class="project-code">PRJ // 11</span>
                             <img src="img/portfolio/kedang-ipil.jpg"
                                 alt="Kedang Ipil yok! Android tourism app on Google Play Store"
                                 class="project-media align-top" loading="lazy"
@@ -786,10 +1167,10 @@
                         </div>
                     </article>
 
-                    <!-- Project 6 -->
-                    <article class="card project-card">
+                    <!-- Project 12 -->
+                    <article class="card project-card" data-project-category="iot">
                         <div class="project-banner has-media">
-                            <span class="project-code">PRJ // 06</span>
+                            <span class="project-code">PRJ // 12</span>
                             <img src="img/portfolio/smart-lamp-demo.jpg"
                                 alt="BlueNo Smart Lamp controlled by Android app over Bluetooth with NodeMCU"
                                 class="project-media" loading="lazy"
@@ -809,10 +1190,10 @@
                         </div>
                     </article>
 
-                    <!-- Project 7 -->
-                    <article class="card project-card">
+                    <!-- Project 13 -->
+                    <article class="card project-card" data-project-category="android">
                         <div class="project-banner has-media">
-                            <span class="project-code">PRJ // 07</span>
+                            <span class="project-code">PRJ // 13</span>
                             <img src="img/portfolio/pinbar-app.jpg"
                                 alt="PINBAR Perawatan Gagal Jantung healthcare Android app on Google Play Store"
                                 class="project-media align-top" loading="lazy"
@@ -832,10 +1213,10 @@
                         </div>
                     </article>
 
-                    <!-- Project 8 -->
-                    <article class="card project-card">
+                    <!-- Project 14 -->
+                    <article class="card project-card" data-project-category="android">
                         <div class="project-banner has-media">
-                            <span class="project-code">PRJ // 08</span>
+                            <span class="project-code">PRJ // 14</span>
                             <img src="img/portfolio/arfacorp-production.jpg"
                                 alt="Arfacorp Production System enterprise Android app on Google Play Store"
                                 class="project-media align-top" loading="lazy"
@@ -1438,6 +1819,393 @@ npm run build</code></pre>
         </div>
     </div>
 
+    <!-- Project Detail Modal (LocalGuard) -->
+    <div class="detail-modal" id="projectDetailModal-localguard" role="dialog" aria-modal="true"
+        aria-labelledby="detailTitle-localguard">
+        <div class="detail-dialog">
+            <div class="detail-bar">
+                <span>PROJECT DETAIL // LOCALGUARD</span>
+                <button type="button" class="lightbox-close" data-detail-close>ESC / CLOSE</button>
+            </div>
+            <div class="detail-body">
+                <div class="detail-hero">
+                    <div class="tag-list">
+                        <span class="tag tag-gold">v0.2.0</span>
+                        <span class="tag">Android</span>
+                        <span class="tag">On-Device VPN</span>
+                        <span class="tag">No Root</span>
+                    </div>
+                    <h3 id="detailTitle-localguard">LocalGuard &mdash; Root-Free Android Firewall</h3>
+                    <p>
+                        Firewall Android tanpa root yang mengatur akses internet per aplikasi menggunakan
+                        <strong>on-device VPN</strong> dengan aturan yang tersimpan sepenuhnya lokal di perangkat
+                        dan tanpa server VPN eksternal.
+                    </p>
+                    <div class="detail-meta-strip">
+                        <span class="detail-meta-pill">Package: com.tellolabs.localguard</span>
+                        <span class="detail-meta-pill">Min SDK: API 26</span>
+                        <span class="detail-meta-pill">Release: 2026-10-25</span>
+                    </div>
+                    <div class="detail-hero-actions">
+                        <a href="https://github.com/yusriyadi/localguard" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> Lihat Repository
+                        </a>
+                        <a href="https://github.com/yusriyadi/localguard/releases/download/first-release/LocalGuard-0.2.0-release.apk"
+                            target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i> Download APK (v0.2.0)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-gallery detail-gallery--two detail-gallery--mobile" aria-label="LocalGuard screenshots">
+                    <button type="button" class="detail-thumb" data-open-gallery="localguard" data-open-index="0">
+                        <img src="img/portfolio/localguard-1.jpg" alt="LocalGuard Firewall Control">
+                        <span class="detail-thumb-label">1. Kontrol Firewall</span>
+                    </button>
+                    <button type="button" class="detail-thumb" data-open-gallery="localguard" data-open-index="1">
+                        <img src="img/portfolio/localguard-2.jpg" alt="LocalGuard Per-App Rules">
+                        <span class="detail-thumb-label">2. Aturan Per Aplikasi</span>
+                    </button>
+                </div>
+
+                <div class="detail-section">
+                    <div class="detail-section-title">Fitur Utama</div>
+                    <div class="detail-feature-card">
+                        <ul class="detail-list">
+                            <li><strong>On-Device VPN Tanpa Root:</strong> Memblokir atau mengizinkan koneksi internet per aplikasi langsung di perangkat tanpa mengirim trafik ke server eksternal.</li>
+                            <li><strong>Aturan Tersimpan Lokal:</strong> Ringkasan jumlah aplikasi <em>Diizinkan</em> vs. <em>Diblokir</em> dengan toggle instan per aplikasi.</li>
+                            <li><strong>Pencarian &amp; Filter Cepat:</strong> Cari berdasarkan nama atau package name, filter <code>Semua</code> / <code>Diblokir</code> / <code>Diizinkan</code>, serta opsi tampilkan aplikasi sistem.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal (AppFin) -->
+    <div class="detail-modal" id="projectDetailModal-appfin" role="dialog" aria-modal="true"
+        aria-labelledby="detailTitle-appfin">
+        <div class="detail-dialog">
+            <div class="detail-bar">
+                <span>PROJECT DETAIL // APPFIN</span>
+                <button type="button" class="lightbox-close" data-detail-close>ESC / CLOSE</button>
+            </div>
+            <div class="detail-body">
+                <div class="detail-hero">
+                    <div class="tag-list">
+                        <span class="tag tag-gold">v0.1.0</span>
+                        <span class="tag">Android</span>
+                        <span class="tag">Accessibility Service</span>
+                        <span class="tag">No Root / Shizuku</span>
+                    </div>
+                    <h3 id="detailTitle-appfin">AppFin &mdash; Batch &amp; Single App Force Stopper</h3>
+                    <p>
+                        Utilitas Android untuk menghentikan paksa (<em>force stop</em>) aplikasi satu per satu maupun
+                        secara batch melalui <strong>Accessibility Service</strong>, lengkap dengan daftar pengecualian,
+                        ringkasan hasil sesi, dan pembatalan proses &mdash; tanpa root atau Shizuku.
+                    </p>
+                    <div class="detail-meta-strip">
+                        <span class="detail-meta-pill">Package: com.tellolabs.appfin</span>
+                        <span class="detail-meta-pill">Min SDK: API 26</span>
+                        <span class="detail-meta-pill">Release: 2026-10-25</span>
+                    </div>
+                    <div class="detail-hero-actions">
+                        <a href="https://github.com/yusriyadi/appfin" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> Lihat Repository
+                        </a>
+                        <a href="https://github.com/yusriyadi/appfin/releases/download/first-release/app-release.apk"
+                            target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i> Download APK (v0.1.0)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-gallery detail-gallery--two detail-gallery--mobile" aria-label="AppFin screenshots">
+                    <button type="button" class="detail-thumb" data-open-gallery="appfin" data-open-index="0">
+                        <img src="img/portfolio/appfin-1.jpg" alt="AppFin Active Apps">
+                        <span class="detail-thumb-label">1. Daftar Aplikasi Aktif</span>
+                    </button>
+                    <button type="button" class="detail-thumb" data-open-gallery="appfin" data-open-index="1">
+                        <img src="img/portfolio/appfin-2.jpg" alt="AppFin Settings">
+                        <span class="detail-thumb-label">2. Pengaturan Accessibility</span>
+                    </button>
+                </div>
+
+                <div class="detail-section">
+                    <div class="detail-section-title">Fitur Utama</div>
+                    <div class="detail-feature-card">
+                        <ul class="detail-list">
+                            <li><strong>Batch &amp; Individual Force Stop:</strong> Tab <code>Active</code>, <code>Stopped</code>, dan <code>Excluded</code> dengan tombol satu klik <em>Hentikan semua</em>.</li>
+                            <li><strong>Tanpa Root &amp; Shizuku:</strong> Memanfaatkan Android Accessibility Service secara transparan untuk mengoperasikan layar Settings.</li>
+                            <li><strong>Kontrol Daftar Fleksibel:</strong> Opsi tampilkan aplikasi sistem, tampilkan package name, pencarian cepat, serta pengecualian aplikasi penting.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal (Tellauncher) -->
+    <div class="detail-modal" id="projectDetailModal-tellauncher" role="dialog" aria-modal="true"
+        aria-labelledby="detailTitle-tellauncher">
+        <div class="detail-dialog">
+            <div class="detail-bar">
+                <span>PROJECT DETAIL // TELLAUNCHER</span>
+                <button type="button" class="lightbox-close" data-detail-close>ESC / CLOSE</button>
+            </div>
+            <div class="detail-body">
+                <div class="detail-hero">
+                    <div class="tag-list">
+                        <span class="tag tag-gold">v0.5.1</span>
+                        <span class="tag">Android</span>
+                        <span class="tag">Minimalist Launcher</span>
+                        <span class="tag">Offline</span>
+                    </div>
+                    <h3 id="detailTitle-tellauncher">Tellauncher &mdash; Minimalist Android Launcher</h3>
+                    <p>
+                        Launcher Android minimalis dengan layar beranda yang tenang (<em>quiet Home screen</em>),
+                        pencarian aplikasi cepat, rak aplikasi kustom (<em>custom shelves</em>), aplikasi tersembunyi
+                        &amp; terproteksi, serta backup pengaturan lokal berbasis JSON tanpa akun maupun internet.
+                    </p>
+                    <div class="detail-meta-strip">
+                        <span class="detail-meta-pill">Package: id.tellolabs.launcher</span>
+                        <span class="detail-meta-pill">Min SDK: API 26</span>
+                        <span class="detail-meta-pill">Release: 2026-10-29</span>
+                    </div>
+                    <div class="detail-hero-actions">
+                        <a href="https://github.com/yusriyadi/tellauncher" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> Lihat Repository
+                        </a>
+                        <a href="https://github.com/yusriyadi/tellauncher/releases/download/v0.5.1/Tellauncher-0.5.1.apk"
+                            target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i> Download APK (v0.5.1)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-gallery detail-gallery--two detail-gallery--mobile" aria-label="Tellauncher screenshots">
+                    <button type="button" class="detail-thumb" data-open-gallery="tellauncher" data-open-index="0">
+                        <img src="img/portfolio/tellauncher-1.jpg" alt="Tellauncher Quiet Home">
+                        <span class="detail-thumb-label">1. Quiet Home Screen</span>
+                    </button>
+                    <button type="button" class="detail-thumb" data-open-gallery="tellauncher" data-open-index="1">
+                        <img src="img/portfolio/tellauncher-2.jpg" alt="Tellauncher App Drawer">
+                        <span class="detail-thumb-label">2. Searchable App Drawer</span>
+                    </button>
+                </div>
+
+                <div class="detail-section">
+                    <div class="detail-section-title">Highlight Rilis (v0.5.0 &ndash; v0.5.1)</div>
+                    <div class="detail-feature-card">
+                        <ul class="detail-list">
+                            <li>Ekspor &amp; impor pengaturan, <em>shelves</em>, aplikasi tersembunyi, dan daftar aplikasi terproteksi dalam format JSON.</li>
+                            <li>Drag untuk mengurutkan <em>custom shelves</em> serta opsi geser antar-rak di dalam app drawer.</li>
+                            <li>Pemisahan arsitektur layar launcher, manajemen pengaturan, dan app discovery dengan regression test untuk urutan aplikasi &amp; saved state.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal (TellApps Shelf) -->
+    <div class="detail-modal" id="projectDetailModal-tellapps-shelf" role="dialog" aria-modal="true"
+        aria-labelledby="detailTitle-tellapps-shelf">
+        <div class="detail-dialog">
+            <div class="detail-bar">
+                <span>PROJECT DETAIL // TELLAPPS SHELF</span>
+                <button type="button" class="lightbox-close" data-detail-close>ESC / CLOSE</button>
+            </div>
+            <div class="detail-body">
+                <div class="detail-hero">
+                    <div class="tag-list">
+                        <span class="tag tag-gold">v0.2.0</span>
+                        <span class="tag">Android</span>
+                        <span class="tag">APK Store Client</span>
+                        <span class="tag">Offline Catalog</span>
+                    </div>
+                    <h3 id="detailTitle-tellapps-shelf">TellApps Shelf &mdash; Private Android App Catalog</h3>
+                    <p>
+                        Klien katalog aplikasi Android untuk menjelajahi rilis TelloLabs, membaca catatan rilis,
+                        mengunduh APK dengan manajemen unduhan, memantau status pemasangan/pembaruan, dan membuka
+                        installer Android &mdash; lengkap dengan cache katalog offline dan tema terang/gelap.
+                    </p>
+                    <div class="detail-meta-strip">
+                        <span class="detail-meta-pill">Package: com.tellolabs.appshelf</span>
+                        <span class="detail-meta-pill">Min SDK: API 26</span>
+                        <span class="detail-meta-pill">Release: 2026-10-29</span>
+                    </div>
+                    <div class="detail-hero-actions">
+                        <a href="https://github.com/yusriyadi/tellapps-shelf" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> Lihat Repository
+                        </a>
+                        <a href="https://github.com/yusriyadi/tellapps-shelf/releases/download/v0.2.0/TellApps-Shelf-0.2.0.apk"
+                            target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i> Download APK (v0.2.0)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-gallery detail-gallery--two detail-gallery--mobile" aria-label="TellApps Shelf screenshots">
+                    <button type="button" class="detail-thumb" data-open-gallery="tellapps-shelf" data-open-index="0">
+                        <img src="img/portfolio/tellapps-shelf-1.jpg" alt="TellApps Shelf Catalog">
+                        <span class="detail-thumb-label">1. Katalog Aplikasi</span>
+                    </button>
+                    <button type="button" class="detail-thumb" data-open-gallery="tellapps-shelf" data-open-index="1">
+                        <img src="img/portfolio/tellapps-shelf-2.jpg" alt="TellApps Shelf App Detail">
+                        <span class="detail-thumb-label">2. Detail &amp; Riwayat Rilis</span>
+                    </button>
+                </div>
+
+                <div class="detail-section">
+                    <div class="detail-section-title">Highlight Rilis (v0.2.0)</div>
+                    <div class="detail-feature-card">
+                        <ul class="detail-list">
+                            <li>Deteksi status pemasangan, pembaruan tersedia, serta tombol buka aplikasi langsung dari halaman detail.</li>
+                            <li>Dukungan self-update TellApps Shelf dari menu Settings beserta informasi tanggal rilis, ukuran APK, dan catatan rilis terbaru.</li>
+                            <li>Pembersihan file APK lama secara aman sambil tetap mempertahankan unduhan aktif dan versi terbaru.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal (Markdown Open) -->
+    <div class="detail-modal" id="projectDetailModal-markdown-open" role="dialog" aria-modal="true"
+        aria-labelledby="detailTitle-markdown-open">
+        <div class="detail-dialog">
+            <div class="detail-bar">
+                <span>PROJECT DETAIL // MARKDOWN OPEN</span>
+                <button type="button" class="lightbox-close" data-detail-close>ESC / CLOSE</button>
+            </div>
+            <div class="detail-body">
+                <div class="detail-hero">
+                    <div class="tag-list">
+                        <span class="tag tag-gold">v1.1.1</span>
+                        <span class="tag">Android</span>
+                        <span class="tag">Markdown</span>
+                        <span class="tag">Mermaid Diagrams</span>
+                        <span class="tag">PDF Export</span>
+                    </div>
+                    <h3 id="detailTitle-markdown-open">Markdown Open &mdash; Offline Markdown &amp; Mermaid Viewer</h3>
+                    <p>
+                        Pembaca dokumen Markdown offline untuk Android dengan <em>syntax highlighting</em>, render
+                        <strong>diagram Mermaid</strong> yang dapat di-zoom &amp; digeser secara independen, dukungan
+                        <em>Open With / Share</em>, serta ekspor ke PDF lewat dialog cetak sistem Android.
+                    </p>
+                    <div class="detail-meta-strip">
+                        <span class="detail-meta-pill">Package: com.tellabs.markdownopen.app</span>
+                        <span class="detail-meta-pill">Min SDK: API 24</span>
+                        <span class="detail-meta-pill">Release: 2026-11-01</span>
+                    </div>
+                    <div class="detail-hero-actions">
+                        <a href="https://github.com/yusriyadi/markdown-open" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> Lihat Repository
+                        </a>
+                        <a href="https://github.com/yusriyadi/markdown-open/releases/download/v1.1.1/Markdown-Open-1.1.1-android-arm64-release-local-signed.apk"
+                            target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i> Download APK (v1.1.1)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-gallery detail-gallery--two detail-gallery--mobile" aria-label="Markdown Open screenshots">
+                    <button type="button" class="detail-thumb" data-open-gallery="markdown-open" data-open-index="0">
+                        <img src="img/portfolio/markdown-open-1.jpg" alt="Markdown Open Mermaid Rendering">
+                        <span class="detail-thumb-label">1. Markdown &amp; Mermaid</span>
+                    </button>
+                    <button type="button" class="detail-thumb" data-open-gallery="markdown-open" data-open-index="1">
+                        <img src="img/portfolio/markdown-open-2.jpg" alt="Markdown Open Table and Code">
+                        <span class="detail-thumb-label">2. Tabel &amp; Syntax Highlight</span>
+                    </button>
+                </div>
+
+                <div class="detail-section">
+                    <div class="detail-section-title">Highlight Rilis (v1.1.1)</div>
+                    <div class="detail-feature-card">
+                        <ul class="detail-list">
+                            <li>Header otomatis bersembunyi saat scroll ke bawah dan muncul kembali saat scroll ke atas agar area baca lebih lega.</li>
+                            <li>Scrolling &amp; zoom diagram Mermaid (<code>-</code>, <code>100%</code>, <code>+</code>, <code>Fit</code>) berjalan independen dari visibilitas header.</li>
+                            <li>Build APK <code>arm64</code> yang dioptimalkan dengan dukungan pemilihan dokumen Android, Open With/Share, dan Export PDF.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal (Network Tabula) -->
+    <div class="detail-modal" id="projectDetailModal-network-tabula" role="dialog" aria-modal="true"
+        aria-labelledby="detailTitle-network-tabula">
+        <div class="detail-dialog">
+            <div class="detail-bar">
+                <span>PROJECT DETAIL // NETWORK TABULA</span>
+                <button type="button" class="lightbox-close" data-detail-close>ESC / CLOSE</button>
+            </div>
+            <div class="detail-body">
+                <div class="detail-hero">
+                    <div class="tag-list">
+                        <span class="tag tag-gold">v0.1.1-m1</span>
+                        <span class="tag">Jetpack Compose</span>
+                        <span class="tag">Material 3</span>
+                        <span class="tag">Read-Only</span>
+                        <span class="tag">~926 KB</span>
+                    </div>
+                    <h3 id="detailTitle-network-tabula">Network Tabula &mdash; Daily App Data Usage Monitor</h3>
+                    <p>
+                        Monitor pemakaian data harian per aplikasi (<em>Proof of Concept</em>) bergaya editorial dengan
+                        <strong>Jetpack Compose (Material 3)</strong>. Hanya membutuhkan izin <code>Usage Access</code>
+                        (<code>PACKAGE_USAGE_STATS</code>) &mdash; tanpa izin <code>INTERNET</code>, VPN, Accessibility,
+                        analitik, iklan, maupun root.
+                    </p>
+                    <div class="detail-meta-strip">
+                        <span class="detail-meta-pill">Package: com.tellabs.networktabula</span>
+                        <span class="detail-meta-pill">Min SDK: API 26</span>
+                        <span class="detail-meta-pill">Release: 2026-12-26</span>
+                    </div>
+                    <div class="detail-hero-actions">
+                        <a href="https://github.com/yusriyadi/network-tabula" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> Lihat Repository
+                        </a>
+                        <a href="https://github.com/yusriyadi/network-tabula/releases/download/v0.1.1-m1/network-tabula-v0.1.1.apk"
+                            target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i> Download APK (v0.1.1-m1)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-gallery detail-gallery--two detail-gallery--mobile" aria-label="Network Tabula screenshots">
+                    <button type="button" class="detail-thumb" data-open-gallery="network-tabula" data-open-index="0">
+                        <img src="img/portfolio/network-tabula-1.jpg" alt="Network Tabula Usage Probe">
+                        <span class="detail-thumb-label">1. Data Usage Probe</span>
+                    </button>
+                    <button type="button" class="detail-thumb" data-open-gallery="network-tabula" data-open-index="1">
+                        <img src="img/portfolio/network-tabula-2.jpg" alt="Network Tabula Apps & UIDs">
+                        <span class="detail-thumb-label">2. Apps &amp; UIDs Breakdown</span>
+                    </button>
+                </div>
+
+                <div class="detail-section">
+                    <div class="detail-section-title">Highlight Rilis (v0.1.1-m1)</div>
+                    <div class="detail-feature-card">
+                        <ul class="detail-list">
+                            <li>Implementasi <em>API Probe</em> untuk membaca statistik pemakaian data harian (<code>Today</code> / <code>Last 24h</code>) via <code>NetworkStatsManager</code>.</li>
+                            <li>Breakdown pemakaian Wi-Fi &amp; Mobile per aplikasi/UID lengkap dengan filter transport, pengurutan (<em>Usage</em> / <em>Name A&ndash;Z</em>), dan <em>Probe Diagnostics</em>.</li>
+                            <li>APK rilis super ringan (~926 KB) dengan R8 minification &amp; resource shrinking.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Lightbox Modal -->
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image preview">
         <div class="lightbox-dialog">
@@ -1655,6 +2423,26 @@ npm run build</code></pre>
                     if (galleriesById[galleryId]) {
                         openLightbox(galleriesById[galleryId], idx);
                     }
+                });
+            });
+
+            /* --- Project Category Filters --- */
+            const filterButtons = Array.from(document.querySelectorAll('[data-project-filter]'));
+            const projectCards = Array.from(document.querySelectorAll('.project-card[data-project-category]'));
+
+            filterButtons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const target = btn.getAttribute('data-project-filter');
+                    filterButtons.forEach(function (b) {
+                        const isActive = b === btn;
+                        b.classList.toggle('is-active', isActive);
+                        b.setAttribute('aria-selected', String(isActive));
+                    });
+                    projectCards.forEach(function (card) {
+                        const cat = card.getAttribute('data-project-category');
+                        const show = target === 'all' || cat === target;
+                        card.classList.toggle('is-hidden', !show);
+                    });
                 });
             });
 
